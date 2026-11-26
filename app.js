@@ -24,3 +24,17 @@ console.log("Categoria granos: ", listarPorCategoria("Granos").length);
 console.log("--- Pruebas de IVA ---");
 console.log("IVA de 10000:", formatearPrecio(calcularIva(10000)));
 console.log("Total con IVA:", formatearPrecio(totalConIva(10000)));
+
+console.log("---Pruebas Mision 2---");
+console.log("Buscar Leche: ", buscarPorNombre("lec"));
+console.log("Vender ID 3 (2 und)", vender(3,2));
+
+console.log("--- Comandos por Consola (Misión 3) ---");
+const [, , comando, arg1, arg2] = process.argv;
+
+if (comando === "vender"){
+    const venta =   vender(Number(arg1), Number(arg2));
+    console.log(venta ? pc.green(`Vendido: ${venta.nombre} (Quedan: ${venta.cantidad})`) : pc.red("Stock insuficiente o producto no existe"))
+}else if (comando === "buscar"){
+    console.table(buscarPorNombre(arg1 || ""));
+}
