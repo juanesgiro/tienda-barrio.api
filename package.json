@@ -1,0 +1,18 @@
+{
+  "name": "tienda-barrio-api",
+  "version": "1.0.0",
+  "description": "App para gestionear inventario de Tienda de barrio",
+  "main": "apps.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "node --watch app.js",
+    "saludo": "echo Hola, soy un script"
+  },
+  "keywords": [],
+  "author": "Juan Esteban Giraldo Rodriguez",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "picocolors": "^1.1.1"
+  }
+}
