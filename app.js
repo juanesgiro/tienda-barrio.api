@@ -1,7 +1,8 @@
 import pc from "picocolors";
 import {formatearPrecio, formatearNombre, calcularIva, totalConIva} from "./utils/formato.js";
 import {productos} from "./data/productos.js";
-import {buscarPorId, listarAgotados, valorInventario, listarPorCategoria} from "./servicios/inventario.js";
+import {buscarPorId, listarAgotados, valorInventario, listarPorCategoria, 
+    buscarPorNombre, vender} from "./servicios/inventario.js";
 
 console.log(pc.green("API Mi Tienda"));
 console.log(pc.yellow("En construcción"));  
