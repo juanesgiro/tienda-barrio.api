@@ -1,9 +1,7 @@
 import pc from "picocolors";
-import {formatearPrecio} from "./utils/formato.js";
-import {formatearNombre} from "./utils/formato.js";
+import {formatearPrecio, formatearNombre, calcularIva, totalConIva} from "./utils/formato.js";
 import {productos} from "./data/productos.js";
-import {buscarPorId, listarAgotados, valorInventario} from "./servicios/inventario.js";
-import { listarPorCategoria } from "./servicios/inventario.js";
+import {buscarPorId, listarAgotados, valorInventario, listarPorCategoria} from "./servicios/inventario.js";
 
 console.log(pc.green("API Mi Tienda"));
 console.log(pc.yellow("En construcción"));  
@@ -21,3 +19,7 @@ console.log("Producto ID 3:", buscarPorId(3));
 console.log("Productos agotados:", listarAgotados());
 console.log("Valor total inventario:", formatearPrecio(valorInventario()));
 console.log("Categoria granos: ", listarPorCategoria("Granos").length);
+
+console.log("--- Pruebas de IVA ---");
+console.log("IVA de 10000:", formatearPrecio(calcularIva(10000)));
+console.log("Total con IVA:", formatearPrecio(totalConIva(10000)));
